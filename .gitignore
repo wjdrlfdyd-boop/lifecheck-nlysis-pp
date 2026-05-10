@@ -1,0 +1,4 @@
+Backend/.env.local
+Backend/.env
+*.xcuserstate
+DerivedData/

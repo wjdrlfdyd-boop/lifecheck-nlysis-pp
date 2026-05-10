@@ -1,0 +1,14 @@
+{
+  "name": "lifecheck-analysis-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check:production": "node scripts/check-production.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
